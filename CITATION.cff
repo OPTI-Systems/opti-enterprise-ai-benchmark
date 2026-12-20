@@ -1,16 +1,20 @@
 cff-version: 1.2.0
-message: "Please cite the study with its edition."
-title: "The OPTI Enterprise AI Benchmark 2026"
+message: "Please cite the study using the preferred citation below. If you reuse the guide dataset, please also cite its separate Zenodo record linked in the README."
+type: software
+title: "Reproduction scripts for The OPTI Enterprise AI Benchmark 2026"
 authors:
   - family-names: Călborean
     given-names: Marian
     affiliation: OPTI Software
+    orcid: "https://orcid.org/0009-0000-2900-6033"
   - family-names: Chivu
     given-names: Cătălin
     affiliation: OPTI Software
-version: 1.1.0
-license: CC-BY-4.0
-abstract: "An applied study of accuracy, reliability and cost across five enterprise AI workloads, based on 60 planned runs from 4 to 7 December 2026."
+version: "1.1.0"
+license: MIT
+repository-code: "https://github.com/OPTI-Systems/opti-enterprise-ai-benchmark"
+url: "https://www.opti-software.com/post/enterprise-ai-benchmark-2026/"
+abstract: "These scripts reproduce the published calculations for 60 planned runs across five enterprise AI tasks in Romanian."
 keywords:
   - enterprise AI benchmark
   - LLM evaluation
@@ -19,3 +23,24 @@ keywords:
   - knowledge extraction
   - Gemini vs GPT vs Claude
   - Romanian-language AI benchmark
+preferred-citation:
+  type: report
+  title: "The OPTI Enterprise AI Benchmark 2026"
+  authors:
+    - family-names: Călborean
+      given-names: Marian
+      affiliation: OPTI Software
+      orcid: "https://orcid.org/0009-0000-2900-6033"
+    - family-names: Chivu
+      given-names: Cătălin
+      affiliation: OPTI Software
+  institution:
+    name: OPTI Software
+  publisher:
+    name: OPTI Software
+  year: 2026
+  month: 12
+  date-published: "2026-12-19"
+  version: "1.1"
+  doi: "10.5281/zenodo.25445940"
+  license: CC-BY-4.0

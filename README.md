@@ -9,13 +9,13 @@ From 4 to 7 December 2026 we tested Gemini 4 Neon, GPT-6.2 Astra, Claude Opus 5.
 
 ## Read the study
 
-[Study (PDF)](studies/2026-12/STUDY.pdf) | [Markdown version](studies/2026-12/STUDY.md) | [Methodology](studies/2026-12/METHODOLOGY.md) | [Data dictionary](studies/2026-12/DATA_DICTIONARY.md)
+[Study (PDF)](studies/2026-12/STUDY.pdf) | [Study on Zenodo](https://doi.org/10.5281/zenodo.25445940) | [Markdown version](studies/2026-12/STUDY.md) | [Methodology](studies/2026-12/METHODOLOGY.md) | [Data dictionary](studies/2026-12/DATA_DICTIONARY.md)
 
-Publication page: https://www.opti-software.com/post/enterprise-ai-benchmark-2026/.
+[OPTI article and interactive score calculator](https://www.opti-software.com/post/enterprise-ai-benchmark-2026/)
 
 ## Results
 
-All four models exceeded 97% F1 when extracting industrial product dimensions, but complete product accuracy ranged from 87% to 94%. Astra found more of the quantitative reference. Neon achieved the highest F1 for explicit cross-references (98.49%). Sonnet delivered usable final results for all 15 planned runs at the lowest recorded API cost.
+All four models exceeded 97% F1 when extracting industrial product dimensions, but complete product accuracy ranged from 87% to 94%. On usable runs, Astra recovered the largest share of the verified quantitative claims in both the web pages and the PDF text. Neon achieved the highest F1 for explicit cross-references (98.49%). Sonnet delivered usable final results for all 15 planned runs at the lowest recorded API cost.
 
 | Model | Overall score / 100 | Usable final results | Recorded API cost |
 |---|---:|---:|---:|
@@ -64,6 +64,8 @@ The private export script requires the original authorized archive and a locally
 
 The guide dataset contains [4,742 reviewed candidate variants](data/guide_reference_candidates.jsonl). The three reference tables group accepted variants into 227 web claims, 187 document claims and 144 directed references.
 
+The guide dataset is archived on Zenodo as [Romanian Business Document Information Extraction Dataset: Quantitative Claims and Cross-References](https://doi.org/10.5281/zenodo.25447069) (version 1.1.0).
+
 ## Scope and disclosures
 
 The reference is pooled, not exhaustive. The repository reproduces the published calculations, not the original API execution or independent item-level scoring. The full prompt assembly, final runner, raw responses and candidate-to-run associations are not included. Proprietary industrial inputs and judgments are withheld.
@@ -72,6 +74,8 @@ OPTI Software is a Google Cloud Partner. We conducted this study internally. Ope
 
 ## Citation and license
 
-Călborean, M., & Chivu, C. (2026). *The OPTI Enterprise AI Benchmark 2026*. OPTI Software, edition 1.1. See [CITATION.cff](CITATION.cff).
+Călborean, M., & Chivu, C. (2026). *The OPTI Enterprise AI Benchmark 2026* (Version 1.1). OPTI Software. <https://doi.org/10.5281/zenodo.25445940>
+
+GitHub uses [CITATION.cff](CITATION.cff) for the study citation. If you reuse the guide dataset, please also cite its [separate Zenodo record](https://doi.org/10.5281/zenodo.25447069).
 
 Original scripts: MIT. Study and OPTI-owned released data: CC BY 4.0. Third-party rights are excluded. See [LICENSE](LICENSE) and [NOTICE](NOTICE.md).
