@@ -64,7 +64,8 @@ The private export script requires the original authorized archive and a locally
 
 The guide dataset contains [4,742 reviewed candidate variants](data/guide_reference_candidates.jsonl). The three reference tables group accepted variants into 227 web claims, 187 document claims and 144 directed references.
 
-The guide dataset is archived on Zenodo as [Romanian Business Document Information Extraction Dataset: Quantitative Claims and Cross-References](https://doi.org/10.5281/zenodo.25447069) (version 1.1.0).
+The guide dataset is archived on Zenodo as [Romanian Business Document Information Extraction Dataset: Quantitative Claims and Cross-References](https://doi.org/10.5281/zenodo.25447069) (version 1.1.0) 
+ and can be visualized on [Hugging Face](https://huggingface.co/datasets/optisoftware/romanian-business-information-extraction)
 
 ## Scope and disclosures
 
