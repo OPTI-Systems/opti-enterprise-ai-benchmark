@@ -1,12 +1,41 @@
 name: Verify public benchmark arithmetic
-on: [push, pull_request, workflow_dispatch]
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      verify_release:
+        description: 'Verify the original v1.1.0 release using this workflow'
+        type: boolean
+        required: false
+        default: false
+
+permissions:
+  contents: read
+
 jobs:
   verify:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - name: Check out the selected revision
+        uses: actions/checkout@v6
         with:
-          python-version: '3.11'
-      - run: python scripts/reproduce.py
-      - run: git diff --exit-code -- results/ datasets/guide-1/references/
+          ref: ${{ inputs.verify_release && 'refs/tags/v1.1.0' || '' }}
+          persist-credentials: false
+
+      - name: Display the revision being verified
+        run: |
+          git rev-parse --show-object-format
+          git rev-parse HEAD
+
+      - name: Set up Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+
+      - name: Reproduce the benchmark tables
+        run: python scripts/reproduce.py
+
+      - name: Check the regenerated files against Git
+        run: git diff --exit-code -- results/ datasets/guide-1/references/
