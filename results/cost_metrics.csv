@@ -1,0 +1,21 @@
+model,task,unit,correct_units,reported_cost_usd,cost_complete,cost_per_unit_usd
+neon,T1,100 exact products,555.0,5.066057,1,0.912803063063063
+neon,T2,1 query meeting recorded success rule,21.0,1.7357040000000001,1,0.08265257142857144
+neon,T3,100 accepted claims,553.0,3.712145,1,0.6712739602169981
+neon,T4a,100 accepted claims,302.0,3.035829,1,1.0052413907284767
+neon,T4b,100 accepted edges,424.0,2.9698130000000003,1,0.7004275943396228
+astra,T1,100 exact products,566.0,4.40525,1,0.7783127208480565
+astra,T2,1 query meeting recorded success rule,21.0,1.772403,1,0.08440014285714285
+astra,T3,100 accepted claims,664.0,7.214202,0,
+astra,T4a,100 accepted claims,363.0,4.649173,1,1.2807639118457301
+astra,T4b,100 accepted edges,429.0,3.932048,1,0.9165613053613053
+opus,T1,100 exact products,560.0,5.419499999999999,1,0.9677678571428571
+opus,T2,1 query meeting recorded success rule,18.0,1.9220760000000001,1,0.106782
+opus,T3,100 accepted claims,0,6.709927,1,
+opus,T4a,100 accepted claims,310.0,5.041767,1,1.6263764516129031
+opus,T4b,100 accepted edges,420.0,2.647889,1,0.630449761904762
+sonnet,T1,100 exact products,523.0,3.0431030000000003,1,0.5818552581261951
+sonnet,T2,1 query meeting recorded success rule,19.0,0.982768,1,0.05172463157894737
+sonnet,T3,100 accepted claims,476.0,3.1664440000000003,1,0.6652193277310925
+sonnet,T4a,100 accepted claims,335.0,1.729224,1,0.5161862686567165
+sonnet,T4b,100 accepted edges,368.0,1.490486,1,0.4050233695652174

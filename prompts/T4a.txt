@@ -1,0 +1,1 @@
+T4a: analizează integral PDF-ul nativ al Ghidului #1, inclusiv tabele, grafice, cod și exemple. Nu accesa web sau alte ghiduri. Aplică regulile comune de extragere exhaustivă; în schema comună fiecare dovadă are page (index fizic PDF de la 1), section și quote, fără url. Raportează paginile neanalizabile. Nu include numerele editoriale.

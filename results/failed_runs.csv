@@ -1,0 +1,7 @@
+id,model,task,rep,status,finish_reason,cost_usd
+55,astra,T4a,1,invalid_json,completed,1.743656
+11,neon,T4a,2,incomplete,MAX_TOKENS,1.150665
+22,opus,T3,1,incomplete,max_tokens,2.236659
+23,opus,T3,2,incomplete,max_tokens,2.236634
+24,opus,T3,3,incomplete,max_tokens,2.236634
+27,opus,T4a,3,incomplete,max_tokens,1.332323

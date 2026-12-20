@@ -1,0 +1,17 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "OPTI Enterprise AI Benchmark 2026: Romanian business guide reference",
+  "description": "Archived Romanian-language guide text, six web snapshots and pooled human-reviewed candidate variants, with canonical reference groups for 227 web claims, 187 document claims and 144 directed cross-reference edges. The reference is pooled. Candidate-to-run associations are not included.",
+  "version": "1.1.0",
+  "inLanguage": ["ro", "en"],
+  "creator": [
+    {"@type": "Person", "name": "Marian Călborean", "affiliation": {"@type": "Organization", "name": "OPTI Software"}},
+    {"@type": "Person", "name": "Cătălin Chivu", "affiliation": {"@type": "Organization", "name": "OPTI Software"}}
+  ],
+  "publisher": {"@type": "Organization", "name": "OPTI Software"},
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "conditionsOfAccess": "License applies to OPTI-owned released material only; third-party rights are excluded. The industrial catalogue and proprietary judgments are not included.",
+  "isBasedOn": "https://www.opti.ro/ai-2026/ghid-recomandari-upsell/",
+  "keywords": ["enterprise AI benchmark", "Romanian information extraction", "pooled reference", "knowledge graph", "LLM evaluation"]
+}

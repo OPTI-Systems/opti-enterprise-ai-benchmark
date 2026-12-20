@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "Please cite the study with its edition."
+title: "The OPTI Enterprise AI Benchmark 2026"
+authors:
+  - family-names: Călborean
+    given-names: Marian
+    affiliation: OPTI Software
+  - family-names: Chivu
+    given-names: Cătălin
+    affiliation: OPTI Software
+version: 1.1.0
+license: CC-BY-4.0
+abstract: "An applied study of accuracy, reliability and cost across five enterprise AI workloads, based on 60 planned runs from 4 to 7 December 2026."
+keywords:
+  - enterprise AI benchmark
+  - LLM evaluation
+  - industrial data extraction
+  - technical product search
+  - knowledge extraction
+  - Gemini vs GPT vs Claude
+  - Romanian-language AI benchmark

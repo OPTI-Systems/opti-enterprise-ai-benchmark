@@ -1,0 +1,22 @@
+[
+  {
+    "role": "original report archive",
+    "sha256": "146644f5516ba956338c9d5caccf5158893fad3562e3e1d659f0de4b2b0ba140",
+    "public_original": false
+  },
+  {
+    "role": "author clarification workbook",
+    "sha256": "9ab054927a52fe5fc0ed2e4181b375489c91d4cdd4b689659e6ef60e8e539e41",
+    "public_original": false
+  },
+  {
+    "role": "configuration and prompt archive",
+    "sha256": "c3d5383a5c974dcf5a1eafa918efe9614446c7e22899c9806911e98cc4a86d91",
+    "public_original": false
+  },
+  {
+    "role": "website snapshot archive",
+    "sha256": "f87f2eb8ee88a5d9cebc0d6f6a4642b0d7ccc5eab4de9d64db4434619e3f5cdf",
+    "public_original": false
+  }
+]

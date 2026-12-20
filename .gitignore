@@ -1,0 +1,13 @@
+.env
+*.key
+*.pem
+config.php
+final_config.php
+reports.zip
+private/
+raw/
+var/
+__pycache__/
+.venv/
+.DS_Store
+desktop.ini

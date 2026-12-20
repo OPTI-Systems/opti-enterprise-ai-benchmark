@@ -1,0 +1,12 @@
+run_id,date,event,claims_dropped
+7,2026-12-04,revalidate_date_unit_fix,0
+10,2026-12-04,revalidate_date_unit_fix,0
+37,2026-12-04,revalidate_date_unit_fix,0
+53,2026-12-05,technical_retry,0
+12,2026-12-07,revalidate_option_b,2
+25,2026-12-07,revalidate_option_b,1
+39,2026-12-07,revalidate_option_b,0
+40,2026-12-07,revalidate_option_b,3
+52,2026-12-07,revalidate_option_b,3
+60,2026-12-07,technical_retry,0
+32,2026-12-07,resume_missing_lot,0

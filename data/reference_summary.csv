@@ -1,0 +1,7 @@
+task,kind,candidate_rows,accepted_canonical_keys,rejected_canonical_keys,mixed_verdict_keys,manual_rows
+T1,dim,578,506,4,0,4
+T2,search,2000,2000,0,0,2000
+T3,claim,1830,227,57,0,0
+T4a,claim,1457,187,77,0,0
+T4b,edge,1154,144,58,0,0
+T4b,node,301,131,8,4,0

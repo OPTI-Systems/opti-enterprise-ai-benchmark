@@ -1,0 +1,51 @@
+{
+  "captured_date": "2026-12-04",
+  "guide_mode": "text",
+  "guide_text_file": "guide1.txt",
+  "guide_text_sha256": "dcd1460c4d943489e84c55fae7f56bd030fdd81aaaccca75857ef81e729c3673",
+  "physical_page_markers": 172,
+  "web_pages": [
+    {
+      "url": "https://www.opti.ro/ai-2026/ghid-recomandari-upsell/cookbook-cod-recomandari-ai/",
+      "file": "web_snapshot/cookbook-cod-recomandari-ai.json",
+      "content_sha256": "05f6def39429831afd42b854472b20871d77aff761b6908b1f8c771912feeaea",
+      "file_sha256": "28cc09bfba74bce5d305878b0dde4079f9888d75cb881b0face7a6af4a491650",
+      "truncated": false
+    },
+    {
+      "url": "https://www.opti.ro/ai-2026/ghid-recomandari-upsell/ce-industrii-livrabile-b2b-ai/",
+      "file": "web_snapshot/ce-industrii-livrabile-b2b-ai.json",
+      "content_sha256": "38319699d2af3f8fe3fe0cd8e24764bf2f947477d2d51b4ffe77a8db8095c008",
+      "file_sha256": "ca7e57477b0619e3aa5e004c89673ecd8693764be98b76950c665272ede907cc",
+      "truncated": false
+    },
+    {
+      "url": "https://www.opti.ro/ai-2026/ghid-recomandari-upsell/cand-control-si-buget-ai/",
+      "file": "web_snapshot/cand-control-si-buget-ai.json",
+      "content_sha256": "23225f57c0e8e14fb066ed1b8ffc7d61b67fffa7104667a34780b59a5da17076",
+      "file_sha256": "3a081851a19a98eda331bd0242a8b76bd03863686010bfb07517507361dde448",
+      "truncated": false
+    },
+    {
+      "url": "https://www.opti.ro/ai-2026/ghid-recomandari-upsell/de-ce-ai-vanzari-b2b/",
+      "file": "web_snapshot/de-ce-ai-vanzari-b2b.json",
+      "content_sha256": "ae2b5e570493244a6b072fe8948a1eeb631d2d8035041008c6594a9de3b09a0a",
+      "file_sha256": "39e82f92684350f0328c1c06383e4d227a9a91145d3735d7724fc185c9808099",
+      "truncated": false
+    },
+    {
+      "url": "https://www.opti.ro/ai-2026/ghid-recomandari-upsell/",
+      "file": "web_snapshot/ghid-recomandari-upsell.json",
+      "content_sha256": "2956056fb384def839c459c037f88df0f71b6f0ac02b54da99b41b7b2b3921be",
+      "file_sha256": "4c899aa001d6ab92d4ef651eecf74a842deaf410b1ccf1353352e08b7145ad86",
+      "truncated": false
+    },
+    {
+      "url": "https://www.opti.ro/ai-2026/ghid-recomandari-upsell/cum-tehnologie-recomandari-ai/",
+      "file": "web_snapshot/cum-tehnologie-recomandari-ai.json",
+      "content_sha256": "94d56789e12bfeb137acb5650328c4188a23d874447983aeddf9beca72816c0f",
+      "file_sha256": "a4a434da51123f177e95fdda6d607844dbbc5e3a22f00481f45186fae3d9fc04",
+      "truncated": false
+    }
+  ]
+}

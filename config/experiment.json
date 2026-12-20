@@ -1,0 +1,79 @@
+{
+  "study_id": "2026-12",
+  "dates": "2026-12-04 to 2026-12-07",
+  "models": {
+    "neon": {
+      "provider": "Vertex AI",
+      "model_id": "gemini-4-neon",
+      "effort": "HIGH",
+      "location": "global",
+      "caching": "implicit",
+      "nominal_rates_usd_per_million": {
+        "input": 3,
+        "output": 15,
+        "cache_read": 0.15,
+        "cache_write": 0
+      }
+    },
+    "astra": {
+      "provider": "OpenAI",
+      "model_id": "gpt-6.2-astra",
+      "effort": "high",
+      "caching": "retention 24h",
+      "nominal_rates_usd_per_million": {
+        "input": 8,
+        "output": 40,
+        "cache_read": 0.4,
+        "cache_write": 0
+      },
+      "configured_long_context": {
+        "threshold": 272000,
+        "input_multiplier": 2,
+        "output_multiplier": 1.5
+      }
+    },
+    "opus": {
+      "provider": "Anthropic",
+      "model_id": "claude-opus-5-5",
+      "effort": "high",
+      "thinking": "adaptive",
+      "caching": "1h TTL",
+      "nominal_rates_usd_per_million": {
+        "input": 4,
+        "output": 20,
+        "cache_read": 0.2,
+        "cache_write": 5,
+        "cache_write_1h": 8
+      }
+    },
+    "sonnet": {
+      "provider": "Anthropic",
+      "model_id": "claude-sonnet-5-5",
+      "effort": "high",
+      "thinking": "adaptive",
+      "caching": "1h TTL",
+      "nominal_rates_usd_per_million": {
+        "input": 2,
+        "output": 10,
+        "cache_read": 0.1,
+        "cache_write": 2.5,
+        "cache_write_1h": 4
+      }
+    }
+  },
+  "repetitions": 3,
+  "configured_output_tokens": 65536,
+  "timeout_seconds": 1800,
+  "max_fetch_calls": 10,
+  "T1_lots": 2,
+  "T1_fields": [
+    "id",
+    "sku",
+    "description"
+  ],
+  "expected_products": 200,
+  "guide_mode": "text",
+  "expected_pages": 172,
+  "web_snapshot_date": "2026-12-04",
+  "budget_note": "Provider-specific budget controls were used; one Astra charge is incomplete. Exact effective API payloads and endpoint URLs were not retained in the public evidence."
+}

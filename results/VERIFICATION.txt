@@ -1,0 +1,6 @@
+PASS: 60 run identities, 525 metric records, per-run scores and P/R/F1, four overall scores and recorded costs.
+PASS: alternative scoring, 20 model/task variability rows, 558 accepted guide reference groups, six snapshot hashes and 172 page markers.
+Final usable results: 54/60.
+Recorded API cost: $70.645808 (incomplete).
+
+No new results or annotations were added in edition 1.1.

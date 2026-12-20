@@ -1,0 +1,11 @@
+query_id,query,disclosure
+Q01,[REDACTED EXACT SKU],client-specific identifier withheld
+Q02,[REDACTED REFORMATTED SKU],client-specific identifier withheld
+Q03,surub 100mm,author-confirmed query
+Q04,teu fonta DN300,author-confirmed query
+Q05,reductie PE100 SDR17.6 110x90,author-confirmed query
+Q06,teu redus DN300x100 PN16,author-confirmed query
+Q07,surub M14 100mm,author-confirmed query
+Q08,colier reparatie 400mm L300,author-confirmed query
+Q09,teu compresiune 25x1,author-confirmed query
+Q10,teu fonta DN9999 PN100,intended no-match case; trailing author annotation omitted
